@@ -1,0 +1,4 @@
+Lead: Ahmed <ahmed@example.com> budget=$1500
+Email valid: True
+Status: HOT lead
+Saved: leads.csv
